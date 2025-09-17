@@ -1,0 +1,8 @@
+.pio
+
+# secrets
+src/secrets.h
+
+# clangd
+.cache/
+compile_commands.json
